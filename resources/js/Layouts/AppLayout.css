@@ -3,13 +3,12 @@ aside.ant-layout-sider {
     top: 0;
     height: 100vh;
     align-self: flex-start;
-    overflow-y: auto;
-    overflow-x: hidden;
     z-index: 15;
 }
 
-aside.ant-layout-sider.ant-layout-sider-zero-width {
-    overflow-x: visible;
+aside.ant-layout-sider .ant-menu {
+    max-height: calc(100vh - 56px);
+    overflow-y: auto;
 }
 
 .app-layout-header.ant-layout-header {
